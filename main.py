@@ -1,4 +1,4 @@
-ENTRY_LINE = "Egg-Crunch Yogurt Bowl: 2 eggs, 40g oats, 100g yogurt, 50g frozen peas. 1) Microwave oats+peas 90 sec. 2) Fry eggs 3 min. 3) Layer oats, veg, eggs, yogurt. ~24g protein, 8 min, under ."
+ENTRY_LINE = "Egg-Crunch Yogurt Bowl: 2 eggs, 40g oats, 100g yogurt, 50g frozen peas. 1) Microwave oats+peas 90 sec. 2) Fry eggs 3 min. 3) Layer oats, veg, eggs, yogurt. ~24g protein, 8 min, under $1."
 
 import os
 
